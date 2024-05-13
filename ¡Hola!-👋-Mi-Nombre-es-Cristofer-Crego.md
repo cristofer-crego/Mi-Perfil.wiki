@@ -1,4 +1,3 @@
-Welcome to the Mi-Perfil wiki!
 👨‍💻  > ¿Quién soy?
 
 Soy un apasionado programador FullStack con un enfoque especializado en diseño Front-End y creación de material visual. Mi viaje en el mundo de la programación comenzó en una escuela técnica, donde descubrí y cultivé mi pasión por la tecnología y el desarrollo de software. Me gradué como Técnico Informático de esa institución, lo que me proporcionó una base sólida en conceptos y prácticas fundamentales en el campo de la informática. Actualmente, estoy en proceso de graduarme en Henry, 🤝 una experiencia educativa intensiva y transformadora que me ha brindado habilidades avanzadas en desarrollo web FullStack. Esta formación integral me ha permitido combinar mis habilidades técnicas con mi pasión por el diseño y la creación visual, proporcionándome una perspectiva amplia y versátil para abordar proyectos tanto desde el punto de vista técnico como estético.
