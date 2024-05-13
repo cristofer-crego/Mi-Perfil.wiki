@@ -30,7 +30,7 @@ Nodo.js
 
 PostgreSQL
 
-Secualize.js
+Sequalize.js
 
 Además de estas tecnologías clave, también tengo experiencia en HTML5 y CSS, que son los pilares fundamentales para la construcción de interfaces web modernas y atractivas.
 
